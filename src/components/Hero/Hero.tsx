@@ -48,7 +48,7 @@ const Hero: React.FC = () => {
             <span className="t-key">school</span>{'    = '}
             <span className="t-val">"Georgia State University"{'\n'}</span>
             <span className="t-key">gpa</span>{'       = '}
-            <span className="t-val">{'3.32\n'}</span>
+            <span className="t-val">{'3.35\n'}</span>
             {'\n'}
             <span className="t-key">stack</span>{' = [\n'}
             {'  '}

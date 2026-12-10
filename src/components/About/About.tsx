@@ -2,7 +2,7 @@ import React from 'react';
 import './About.css';
 
 const STATS = [
-  { num: '3.32', label: 'GPA at GSU' },
+  { num: '3.35', label: 'GPA at GSU' },
   { num: 'BS', label: 'Computer Science' },
   { num: '340', label: 'Emails hand-labeled for evals' },
   { num: 'ATL', label: 'Covington, GA' },
@@ -20,7 +20,7 @@ const About: React.FC = () => {
           <div className="about__text">
             <p>
               I'm a recent Computer Science graduate from{' '}
-              <strong>Georgia State University</strong> (GPA: 3.32). Lately my work centers on
+              <strong>Georgia State University</strong> (GPA: 3.35). Lately my work centers on
               building with large language models — and on proving whether they actually work.
             </p>
             <p>
