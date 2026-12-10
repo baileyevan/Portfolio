@@ -3,17 +3,7 @@ import { Project, SkillGroup, TimelineItem, ContactInfo } from '../types';
 export const projects: Project[] = [
   {
     id: 1,
-    num: '01 / ML - Data Science Projects',
-    name: 'Kaggle Competitions',
-    description:
-      'Actively building data science-focused projects — exploratory data analysis notebooks, predictive modeling pipelines, and visualizations using Python, pandas, scikit-learn, and matplotlib. Follow on GitHub to stay updated.',
-    tags: ['Python', 'pandas', 'scikit-learn', 'matplotlib', 'PyTorch'],
-    links: [{ label: 'GitHub Profile', url: 'https://github.com/baileyevan/kaggle-projects' }],
-    comingSoon: false,
-  },
-  {
-    id: 2,
-    num: '02 / Featured · Live in Production',
+    num: '01 / Featured · Live in Production',
     name: 'Event Pulse',
     description:
       'Full-stack event discovery and booking platform built with a 6-person agile team. Served as back-end developer — engineered Firestore security rules, data schema, multi-role auth, transaction processing, and geospatial routing via Google Maps API. Delivered across 4 sprints to a live production URL.',
@@ -24,21 +14,30 @@ export const projects: Project[] = [
     ],
   },
   {
-    id: 3,
-    num: '03 / Data Engineering',
+    id: 2,
+    num: '02 / Systems',
     name: 'Python Processor — Numerical Computing Engine',
     description:
-      'Python-based processor simulation implementing signed 32-bit integer parsing with overflow detection and saturation protection. Built modular conversion functions across binary, hex, and decimal — demonstrating precision numeric computing directly applicable to ML pipelines and the internals of libraries like NumPy.',
+      'Python-based processor simulation implementing signed 32-bit integer parsing with overflow detection and saturation protection. Built modular conversion functions across binary, hex, and decimal representations — low-level, spec-driven work that mirrors how real processors handle numeric edge cases.',
     tags: ['Python', 'Numerical Computing', 'Data Representation', 'Computer Architecture'],
     links: [{ label: 'GitHub', url: 'https://github.com/baileyevan/ComputerArchitecureTask1' }],
   },
   {
+    id: 3,
+    num: '03 / Web Application',
+    name: 'Web Pro Jeopardy',
+    description:
+      'Web-based Jeopardy trivia game built with PHP, HTML, CSS, and JSON-backed data storage. Supports dynamic multiplayer turns, session-driven game state, category selection, score tracking, and question progression across rounds — a strong example of structured full-stack web development using core technologies.',
+    tags: ['PHP', 'HTML', 'CSS', 'JSON', 'Session Management', 'Game Logic'],
+    links: [{ label: 'GitHub', url: 'https://github.com/baileyevan/BaileyReese_WebProJeopardyProject' }],
+  },
+  {
     id: 4,
-    num: '04 / SQL & Analytics',
+    num: '04 / Backend & SQL',
     name: 'Database Admin Access Tool',
     description:
-      'Java-based administrative tool interfacing with a relational SQL database via DBeaver. Built query modules to extract, filter, and aggregate records — applying data wrangling and relational modeling skills directly relevant to data science workflows. Streamlined access patterns reduced manual operations measurably.',
-    tags: ['Java', 'SQL', 'DBeaver', 'Data Wrangling', 'Relational Modeling'],
+      'Java-based administrative tool interfacing with a relational SQL database via DBeaver. Built query modules to extract, filter, and aggregate records, and streamlined access patterns that measurably reduced manual admin operations.',
+    tags: ['Java', 'SQL', 'DBeaver', 'Relational Modeling'],
     links: [{ label: 'GitHub', url: 'https://github.com/baileyevan/Database-Admin-Tool' }],
   },
   {
@@ -46,7 +45,7 @@ export const projects: Project[] = [
     num: '05 / Systems',
     name: 'Space Invaders — GBA Game Engine',
     description:
-      'Fully functional Space Invaders built for the GameBoy Advance emulator using C++, Python, and the Butano Engine. Required strict memory management, real-time collision detection, and game-state optimization under tight hardware constraints — reinforcing performance fundamentals behind efficient data processing.',
+      'Fully functional Space Invaders built for the GameBoy Advance emulator using C++, Python, and the Butano Engine. Required strict memory management, real-time collision detection, and game-state optimization under tight hardware constraints.',
     tags: ['C++', 'Python', 'Butano Engine', 'Memory Management', 'Algorithms'],
     links: [{ label: 'GitHub', url: 'https://github.com/baileyevan/Space-Invaders' }],
   },
@@ -54,66 +53,51 @@ export const projects: Project[] = [
 
 export const skillGroups: SkillGroup[] = [
   {
-    icon: '🐍',
-    name: 'Python Ecosystem',
+    icon: '💻',
+    name: 'Languages',
     skills: [
+      { label: 'Java', accent: true },
+      { label: 'TypeScript', accent: true },
+      { label: 'JavaScript', accent: true },
       { label: 'Python', accent: true },
-      { label: 'pandas', accent: true },
-      { label: 'NumPy', accent: true },
-      { label: 'scikit-learn', accent: true },
-      { label: 'Matplotlib', accent: true },
-      { label: 'SciPy' },
-      { label: 'Jupyter' },
+      { label: 'PHP', accent: true },
+      { label: 'C++' },
+      { label: 'SQL' },
     ],
   },
   {
-    icon: '🧠',
-    name: 'Machine Learning',
+    icon: '🌐',
+    name: 'Web Development',
     skills: [
-      { label: 'TensorFlow', accent: true },
-      { label: 'PyTorch', accent: true },
-      { label: 'Keras' },
-      { label: 'regression' },
-      { label: 'classification' },
-      { label: 'ML pipelines' },
+      { label: 'React', accent: true },
+      { label: 'Vite', accent: true },
+      { label: 'REST APIs', accent: true },
+      { label: 'HTML/CSS' },
+      { label: 'Node.js' },
+      { label: 'Formspree' },
     ],
   },
   {
     icon: '🗄️',
-    name: 'Data & Databases',
+    name: 'Databases & Backend',
     skills: [
       { label: 'SQL', accent: true },
       { label: 'Firebase / Firestore', accent: true },
-      { label: 'DBeaver', accent: true },
+      { label: 'DBeaver' },
       { label: 'NoSQL' },
-      { label: 'data modeling' },
-      { label: 'REST APIs' },
-      { label: 'ETL' },
-    ],
-  },
-  {
-    icon: '⚙️',
-    name: 'Engineering',
-    skills: [
-      { label: 'Java' },
-      { label: 'C++' },
-      { label: 'JavaScript' },
-      { label: 'TypeScript' },
-      { label: 'React' },
-      { label: 'Git / GitHub' },
-      { label: 'HTML/CSS' },
+      { label: 'relational modeling' },
+      { label: 'auth & security rules' },
     ],
   },
   {
     icon: '📐',
-    name: 'CS & Math Foundations',
+    name: 'CS Foundations',
     skills: [
       { label: 'Algorithms' },
       { label: 'Data Structures' },
-      { label: 'Statistics & Probability' },
-      { label: 'Linear Algebra' },
-      { label: 'Discrete Math' },
       { label: 'Computer Architecture' },
+      { label: 'Discrete Math' },
+      { label: 'OOP & software design' },
     ],
   },
   {
@@ -121,10 +105,10 @@ export const skillGroups: SkillGroup[] = [
     name: 'Workflow',
     skills: [
       { label: 'Agile / Scrum' },
+      { label: 'Git / GitHub' },
       { label: 'sprint planning' },
       { label: 'team development' },
       { label: 'Google Maps API' },
-      { label: 'sequence diagrams' },
     ],
   },
 ];

@@ -1,6 +1,6 @@
 # Bailey Reese — Portfolio
  
-Personal portfolio site built to showcase data science and software engineering work. Designed with a dark, modern aesthetic and structured for easy content updates.
+Personal portfolio site built to showcase full-stack and software engineering work. Designed with a dark, modern aesthetic and structured for easy content updates.
  
 **Live site:** [baileyevan.github.io/Portfolio](https://baileyevan.github.io/Portfolio)
  

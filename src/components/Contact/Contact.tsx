@@ -30,7 +30,7 @@ const Contact: React.FC = () => {
       <div className="fade-in">
         <h2 className="section-title">Let's Connect</h2>
         <p className="section-sub">
-          Open to data scientist, data analyst, and ML engineer roles. Entry-level,
+          Open to software developer and web development roles. Entry-level,
           internships, and co-ops welcome.
         </p>
       </div>
@@ -93,7 +93,7 @@ const Contact: React.FC = () => {
                 type="text"
                 id="subject"
                 name="subject"
-                placeholder="Data Scientist role at Acme Corp"
+                placeholder="Software Developer role at Acme Corp"
               />
             </div>
             <div className="contact__form-group">

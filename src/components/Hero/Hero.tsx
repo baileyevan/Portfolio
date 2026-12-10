@@ -13,11 +13,11 @@ const Hero: React.FC = () => {
           Bailey<br />
           <span className="hero__name-accent">Reese</span>
         </h1>
-        <p className="hero__title">Data Scientist &amp; Software Developer</p>
+        <p className="hero__title">Software Developer</p>
         <p className="hero__desc">
-          CS graduate from Georgia State University. I build data pipelines, analytical tools,
-          and intelligent applications — combining strong software engineering fundamentals
-          with growing machine learning expertise to solve real problems.
+          CS graduate from Georgia State University. I build full-stack applications and
+          backend systems — from production web apps shipped on agile teams to low-level
+          systems work in Java, Python, and C++.
         </p>
         <div className="hero__cta">
           <a href="#projects" className="btn btn--primary">View Projects</a>
@@ -34,7 +34,7 @@ const Hero: React.FC = () => {
         </div>
         <div className="hero__terminal-body">
           <pre>
-            <span className="t-comment"># Bailey Reese — Data Scientist{'\n'}</span>
+            <span className="t-comment"># Bailey Reese — Software Developer{'\n'}</span>
             {'\n'}
             <span className="t-prompt">$ </span>
             <span className="t-cmd">python profile.py{'\n'}</span>
@@ -52,13 +52,14 @@ const Hero: React.FC = () => {
             {'\n'}
             <span className="t-key">stack</span>{' = [\n'}
             {'  '}
-            <span className="t-val">"Python"</span>{', '}
-            <span className="t-val">"pandas"</span>{', '}
-            <span className="t-val">{'\"scikit-learn\",\n'}</span>
+            <span className="t-val">"React"</span>{', '}
+            <span className="t-val">"TypeScript"</span>{', '}
+            <span className="t-val">{'\"Java\",\n'}</span>
             {'  '}
-            <span className="t-val">"PyTorch"</span>{', '}
+            <span className="t-val">"Python"</span>{', '}
             <span className="t-val">"SQL"</span>{', '}
-            <span className="t-val">{'\"TensorFlow\",\n'}</span>
+            <span className="t-val">"PHP"</span>{', '}
+            <span className="t-val">{'\"C++\",\n'}</span>
             {']\n'}
             {'\n'}
             <span className="t-key">status</span>{' = '}
