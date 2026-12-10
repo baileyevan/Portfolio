@@ -133,7 +133,7 @@ export const timeline: TimelineItem[] = [
     date: '2022 — Spring 2026',
     role: 'B.S. Computer Science',
     company: 'Georgia State University',
-    location: 'Atlanta, GA · GPA: 3.32',
+    location: 'Atlanta, GA · GPA: 3.35',
     bullets: [
       'Data Structures & Algorithms, Database Systems, Computer Architecture, Software Engineering',
       'Discrete Mathematics, Object-Oriented Programming, Web Programming',
