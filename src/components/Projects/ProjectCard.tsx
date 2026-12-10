@@ -28,7 +28,14 @@ const ProjectCard: React.FC<Props> = ({ project }) => {
       </div>
       <div className="project-card__links">
         {project.links.map(({ label, url }) => (
-          <a key={label} className="project-card__link" href={url} target="_blank" rel="noreferrer">
+          <a
+            key={label}
+            className="project-card__link"
+            href={url}
+            target="_blank"
+            rel="noreferrer"
+            aria-label={`${project.name} on ${label} (opens in new tab)`}
+          >
             {label} <ArrowIcon />
           </a>
         ))}
