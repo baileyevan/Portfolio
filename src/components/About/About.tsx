@@ -4,7 +4,7 @@ import './About.css';
 const STATS = [
   { num: '3.32', label: 'GPA at GSU' },
   { num: 'BS', label: 'Computer Science' },
-  { num: '6+', label: 'Projects Shipped' },
+  { num: '340', label: 'Emails hand-labeled for evals' },
   { num: 'ATL', label: 'Covington, GA' },
 ];
 
@@ -15,23 +15,27 @@ const About: React.FC = () => {
       <div className="about__grid fade-in">
         <div>
           <h2 className="section-title">
-            CS Foundation.<br />Full-Stack Focus.
+            CS Foundation.<br />AI-First Engineering.
           </h2>
           <div className="about__text">
             <p>
               I'm a recent Computer Science graduate from{' '}
-              <strong>Georgia State University</strong> (GPA: 3.32) with hands-on experience
-              building full-stack web applications and backend systems on real agile teams.
+              <strong>Georgia State University</strong> (GPA: 3.32). Lately my work centers on
+              building with large language models — and on proving whether they actually work.
             </p>
             <p>
-              My stack centers on <strong>React, TypeScript, Java, and SQL</strong>, backed by a
-              CS foundation in algorithms, data structures, and computer architecture. I've
-              shipped production software from spec to a live deployed URL, not just coursework.
+              My lead project is an email-triage agent built on the <strong>Claude API</strong>,
+              with a written spec, hand-labeled held-out evaluation sets and prompt-injection
+              defenses. I also built <strong>Code Factory</strong>, a multi-agent pipeline in
+              which planner, developer and reviewer agents take a feature from request to
+              reviewed pull request.
             </p>
             <p>
-              I'm actively seeking{' '}
-              <strong>software developer and web development roles</strong> where I can keep
-              growing fast and contribute from day one. Open to internships and co-ops.
+              I'm looking for{' '}
+              <strong>AI engineering and software engineering roles</strong> where LLMs are part
+              of the product or the workflow. My background in full-stack development (React,
+              TypeScript, Python, SQL) and CS fundamentals means I can ship the whole system,
+              not just the prompt.
             </p>
           </div>
         </div>

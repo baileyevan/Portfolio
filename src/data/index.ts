@@ -3,7 +3,34 @@ import { Project, SkillGroup, TimelineItem, ContactInfo } from '../types';
 export const projects: Project[] = [
   {
     id: 1,
-    num: '01 / Featured · Live in Production',
+    num: '01 / Featured · LLM Agent + Evals',
+    name: 'Email Triage Agent',
+    description:
+      'An LLM agent that sorts my Gmail into five categories using the Claude API, driven by a written spec and judged by a measured evaluation rather than vibes: 340 real emails I labeled myself, split into dev and held-out sets, plus 30 adversarial synthetic emails covering phishing and prompt injection. Across about 134 fresh held-out emails, nothing worth keeping was sent to trash. Email content is treated as untrusted input — wrapped, neutralized and rendered as plain text in a FastAPI + React dashboard.',
+    tags: [
+      'Python',
+      'Claude API',
+      'LLM Evaluation',
+      'Pydantic',
+      'Prompt-Injection Defense',
+      'FastAPI',
+      'React',
+      'TF-IDF Retrieval',
+    ],
+    links: [{ label: 'GitHub', url: 'https://github.com/baileyevan/email-triage-agent' }],
+  },
+  {
+    id: 2,
+    num: '02 / AI Dev Tooling · Multi-Agent',
+    name: 'Code Factory',
+    description:
+      "A Claude Code plugin that turns a feature request into a reviewed pull request. A planner agent writes a testable spec, a developer agent builds it, and four independent reviewer agents — QA, security, UX and UI — must all pass the work before it ships. Fix loops are capped and escalate to a human, and a zero-dependency local dashboard shows each run's stage live and flags runs that stall. This version of the site was built with it.",
+    tags: ['Claude Code', 'Multi-Agent Systems', 'Prompt Engineering', 'Node.js', 'Automated Code Review'],
+    links: [{ label: 'GitHub', url: 'https://github.com/baileyevan/code-factory' }],
+  },
+  {
+    id: 3,
+    num: '03 / Production · Team Project',
     name: 'Event Pulse',
     description:
       'Full-stack event discovery and booking platform built with a 6-person agile team. Served as back-end developer — engineered Firestore security rules, data schema, multi-role auth, transaction processing, and geospatial routing via Google Maps API. Delivered across 4 sprints to a live production URL.',
@@ -14,35 +41,8 @@ export const projects: Project[] = [
     ],
   },
   {
-    id: 2,
-    num: '02 / Systems',
-    name: 'Python Processor — Numerical Computing Engine',
-    description:
-      'Python-based processor simulation implementing signed 32-bit integer parsing with overflow detection and saturation protection. Built modular conversion functions across binary, hex, and decimal representations — low-level, spec-driven work that mirrors how real processors handle numeric edge cases.',
-    tags: ['Python', 'Numerical Computing', 'Data Representation', 'Computer Architecture'],
-    links: [{ label: 'GitHub', url: 'https://github.com/baileyevan/ComputerArchitecureTask1' }],
-  },
-  {
-    id: 3,
-    num: '03 / Web Application',
-    name: 'Web Pro Jeopardy',
-    description:
-      'Web-based Jeopardy trivia game built with PHP, HTML, CSS, and JSON-backed data storage. Supports dynamic multiplayer turns, session-driven game state, category selection, score tracking, and question progression across rounds — a strong example of structured full-stack web development using core technologies.',
-    tags: ['PHP', 'HTML', 'CSS', 'JSON', 'Session Management', 'Game Logic'],
-    links: [{ label: 'GitHub', url: 'https://github.com/baileyevan/BaileyReese_WebProJeopardyProject' }],
-  },
-  {
     id: 4,
-    num: '04 / Backend & SQL',
-    name: 'Database Admin Access Tool',
-    description:
-      'Java-based administrative tool interfacing with a relational SQL database via DBeaver. Built query modules to extract, filter, and aggregate records, and streamlined access patterns that measurably reduced manual admin operations.',
-    tags: ['Java', 'SQL', 'DBeaver', 'Relational Modeling'],
-    links: [{ label: 'GitHub', url: 'https://github.com/baileyevan/Database-Admin-Tool' }],
-  },
-  {
-    id: 5,
-    num: '05 / Systems',
+    num: '04 / Systems',
     name: 'Space Invaders — GBA Game Engine',
     description:
       'Fully functional Space Invaders built for the GameBoy Advance emulator using C++, Python, and the Butano Engine. Required strict memory management, real-time collision detection, and game-state optimization under tight hardware constraints.',
@@ -53,6 +53,20 @@ export const projects: Project[] = [
 
 export const skillGroups: SkillGroup[] = [
   {
+    icon: '🤖',
+    name: 'AI & LLM Engineering',
+    skills: [
+      { label: 'Claude / Anthropic API', accent: true },
+      { label: 'LLM Evaluation', accent: true },
+      { label: 'Prompt & Spec Design', accent: true },
+      { label: 'Multi-Agent Workflows', accent: true },
+      { label: 'Structured Output (Pydantic)' },
+      { label: 'Prompt-Injection Defense' },
+      { label: 'Retrieval (TF-IDF)' },
+      { label: 'pandas / scikit-learn' },
+    ],
+  },
+  {
     icon: '💻',
     name: 'Languages',
     skills: [
@@ -60,7 +74,7 @@ export const skillGroups: SkillGroup[] = [
       { label: 'TypeScript', accent: true },
       { label: 'JavaScript', accent: true },
       { label: 'Python', accent: true },
-      { label: 'PHP', accent: true },
+      { label: 'PHP' },
       { label: 'C++' },
       { label: 'SQL' },
     ],
@@ -83,6 +97,7 @@ export const skillGroups: SkillGroup[] = [
     skills: [
       { label: 'SQL', accent: true },
       { label: 'Firebase / Firestore', accent: true },
+      { label: 'FastAPI', accent: true },
       { label: 'DBeaver' },
       { label: 'NoSQL' },
       { label: 'relational modeling' },
