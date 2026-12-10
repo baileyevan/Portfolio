@@ -8,7 +8,7 @@ interface Props {
 }
 
 const ArrowIcon: React.FC = () => (
-  <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.5" width="12" height="12">
+  <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.5" width="12" height="12" aria-hidden="true" focusable="false">
     <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4.5M9.5 2.5V7.5" />
   </svg>
 );
@@ -34,7 +34,7 @@ const ProjectCard: React.FC<Props> = ({ project }) => {
             href={url}
             target="_blank"
             rel="noreferrer"
-            aria-label={`${project.name} on ${label} (opens in new tab)`}
+            aria-label={`${label}: ${project.name} (opens in new tab)`}
           >
             {label} <ArrowIcon />
           </a>
