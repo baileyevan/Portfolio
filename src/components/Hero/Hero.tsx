@@ -13,11 +13,11 @@ const Hero: React.FC = () => {
           Bailey<br />
           <span className="hero__name-accent">Reese</span>
         </h1>
-        <p className="hero__title">Software Developer</p>
+        <p className="hero__title">Software Engineer · AI Systems</p>
         <p className="hero__desc">
-          CS graduate from Georgia State University. I build full-stack applications and
-          backend systems — from production web apps shipped on agile teams to low-level
-          systems work in Java, Python, and C++.
+          CS graduate from Georgia State University. I build software with LLMs at the core —
+          agents that are specified in writing, measured with real evaluations, and hardened
+          against untrusted input — plus the full-stack apps around them.
         </p>
         <div className="hero__cta">
           <a href="#projects" className="btn btn--primary">View Projects</a>
@@ -34,7 +34,7 @@ const Hero: React.FC = () => {
         </div>
         <div className="hero__terminal-body">
           <pre>
-            <span className="t-comment"># Bailey Reese — Software Developer{'\n'}</span>
+            <span className="t-comment"># Bailey Reese — Software Engineer, AI Systems{'\n'}</span>
             {'\n'}
             <span className="t-prompt">$ </span>
             <span className="t-cmd">python profile.py{'\n'}</span>
@@ -52,15 +52,17 @@ const Hero: React.FC = () => {
             {'\n'}
             <span className="t-key">stack</span>{' = [\n'}
             {'  '}
-            <span className="t-val">"React"</span>{', '}
-            <span className="t-val">"TypeScript"</span>{', '}
-            <span className="t-val">{'\"Java\",\n'}</span>
-            {'  '}
             <span className="t-val">"Python"</span>{', '}
-            <span className="t-val">"SQL"</span>{', '}
-            <span className="t-val">"PHP"</span>{', '}
-            <span className="t-val">{'\"C++\",\n'}</span>
+            <span className="t-val">"TypeScript"</span>{', '}
+            <span className="t-val">{'\"React\",\n'}</span>
+            {'  '}
+            <span className="t-val">"FastAPI"</span>{', '}
+            <span className="t-val">"Claude API"</span>{', '}
+            <span className="t-val">{'\"SQL\",\n'}</span>
             {']\n'}
+            {'\n'}
+            <span className="t-key">focus</span>{' = '}
+            <span className="t-val">"LLM agents + evals"{'\n'}</span>
             {'\n'}
             <span className="t-key">status</span>{' = '}
             <span className="t-val">"open_to_work" </span>

@@ -9,7 +9,7 @@ const Skills: React.FC = () => {
       <div className="fade-in">
         <h2 className="section-title">Tools &amp; Technologies</h2>
         <p className="section-sub">
-          My technical stack — with emphasis on full-stack web and software development.
+          My technical stack — centered on building with LLMs, backed by full-stack and software engineering fundamentals.
         </p>
       </div>
       <div className="skills__grid fade-in">

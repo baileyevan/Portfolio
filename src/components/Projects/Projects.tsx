@@ -11,7 +11,7 @@ const Projects: React.FC = () => {
       <div className="fade-in">
         <h2 className="section-title">Selected Work</h2>
         <p className="section-sub">
-          Production-deployed apps and systems projects — more in progress.
+          LLM agents and AI dev tooling, alongside production web apps and systems work — more in progress.
         </p>
       </div>
       <div className="projects__grid fade-in">
